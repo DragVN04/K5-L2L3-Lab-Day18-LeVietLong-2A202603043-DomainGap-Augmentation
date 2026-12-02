@@ -1,0 +1,15 @@
+{
+  "note": "Bo sung Mosaic de tang su da dang ve boi canh va kich thuoc vat the, ky vong cai thien AP50 tren anh that.",
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "mosaic": 0.5
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

@@ -1,0 +1,81 @@
+{
+  "name": "thu3",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Lật ngang ảnh để tăng sự đa dạng về vị trí và hướng của vật thể, kỳ vọng cải thiện AP50 trên ảnh thật.",
+    "real": 1,
+    "synth": {
+      "count": 100
+    },
+    "augment": {
+      "fliplr": 0.5
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 80,
+  "labels": "a1522afbdb10",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 34,
+        "tp": 10,
+        "fp": 2,
+        "ap50": 50.9,
+        "recall": 29.4,
+        "precision": 83.3
+      },
+      "car": {
+        "support": 104,
+        "tp": 63,
+        "fp": 20,
+        "ap50": 66.7,
+        "recall": 60.6,
+        "precision": 75.9
+      },
+      "all": {
+        "support": 138,
+        "tp": 73,
+        "fp": 22,
+        "ap50": 58.8,
+        "recall": 52.9,
+        "precision": 76.8
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 24,
+        "fp": 1,
+        "ap50": 96.0,
+        "recall": 92.3,
+        "precision": 96.0
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 46,
+        "fp": 1,
+        "ap50": 98.0,
+        "recall": 95.8,
+        "precision": 97.9
+      }
+    }
+  }
+}
